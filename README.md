@@ -238,7 +238,6 @@ python main.py scanned.pdf \
 - Increase chunk size: `--chunk-size 6000`
 - Check PDF quality (scanned PDFs need good resolution)
 
-See [TROUBLESHOOTING.md](TROUBLESHOOTING.md) for more details.
 
 ## Performance
 
