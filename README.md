@@ -245,7 +245,7 @@ python main.py scanned.pdf \
 - **Pages:** 3 pages, 8,962 characters
 - **Chunks Processed:** 4
 - **Processing Time:** ~2-3 minutes
-- **Accuracy:** 95%+ on all major fields
+- **Accuracy:** 90%+ on all major fields
 - **Validation:** Passed ✅
 
 ## Roadmap
