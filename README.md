@@ -241,7 +241,7 @@ python main.py scanned.pdf \
 
 ## Performance
 
-**Test Results (Progressive Boat Insurance Quote):**
+**Test Results (Boat Insurance Quote):**
 - **Pages:** 3 pages, 8,962 characters
 - **Chunks Processed:** 4
 - **Processing Time:** ~2-3 minutes
